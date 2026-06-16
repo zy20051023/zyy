@@ -1,0 +1,54 @@
+# IDE
+.idea/
+.vscode/
+
+# Local browser/test automation state
+.playwright-mcp/
+
+# Local env files and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+*.out
+*.err
+
+# Local agent coordination runtime
+.agent/
+.agents/
+.claude/
+skills-lock.json
+runtime/
+
+# Local generated artifacts and research files
+output/
+generated-*.png
+*.pdf
+
+# Frontend/admin local dependencies/cache/build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+**/.npm-cache/
+
+# Backend build/cache/runtime data
+.m2/
+backend/target/
+backend/.m2/
+backend/data/
+backend/backups/
+backend/logs/
+*.db
+*.mv.db
+*.trace.db
+*.lock.db
+
+# OS
+.DS_Store
+Thumbs.db
